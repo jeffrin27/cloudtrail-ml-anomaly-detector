@@ -1,0 +1,52 @@
+{
+  "Records": [
+    {
+      "eventTime": "2026-02-18T09:00:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.168.1.10",
+      "userAgent": "Mozilla/5.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/admin"
+      }
+    },
+    {
+      "eventTime": "2026-02-18T09:05:00Z",
+      "eventName": "CreateUser",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.168.1.10",
+      "userAgent": "aws-cli",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/admin"
+      }
+    },
+    {
+      "eventTime": "2026-02-18T03:15:00Z",
+      "eventName": "AttachRolePolicy",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "sourceIPAddress": "203.0.113.55",
+      "userAgent": "aws-cli",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/admin"
+      }
+    },
+    {
+      "eventTime": "2026-02-18T03:16:00Z",
+      "eventName": "CreateAccessKey",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-west-2",
+      "sourceIPAddress": "203.0.113.55",
+      "userAgent": "aws-cli",
+      "userIdentity": {
+        "type": "IAMUser",
+        "arn": "arn:aws:iam::123456789012:user/admin"
+      }
+    }
+  ]
+}
